@@ -108,3 +108,7 @@ When implementing features:
 3. Implement just enough to pass the test
 4. Refactor to improve structure while keeping tests green
 5. Commit frequently with meaningful messages
+
+## 6. Architecture
+
+See `docs/PRD.md` and `docs/SCHEMA.md` for system definitions.
